@@ -264,7 +264,7 @@ function mostrarMascotas(lista) {
       <div class="col item-mascota" data-especie="${m.especie}" data-raza="${m.raza}">
         <article class="card card-mascota h-100">
           <div class="card-foto ${fondo}">
-            <img src="${m.foto}" alt="${m.raza}" onerror="this.src='img/perro-carrusel.png';">
+            <img src="${m.foto}" alt="${m.raza}" onerror="this.src='IMG/perro-carrusel.png';">
           </div>
           <div class="card-body d-flex flex-column">
             <h3 class="mascota-nombre">${m.nombre}</h3>
