@@ -1,0 +1,143 @@
+html,
+body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #fcfbf8;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030;
+}
+
+.caja-form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 130px;
+  margin-bottom: 50px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.card-form {
+  background-color: #ffffff;
+  padding: 35px 30px;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(9, 75, 57, 0.1);
+  width: 100%;
+  max-width: 440px;
+  box-sizing: border-box;
+}
+
+.card-login {
+  background-color: #ffffff;
+  padding: 35px 30px;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(9, 75, 57, 0.1);
+  width: 100%;
+  max-width: 420px;
+  box-sizing: border-box;
+}
+
+.titulo-form {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #094b39;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 22px;
+}
+
+.label-form {
+  display: block;
+  font-weight: 600;
+  color: #094b39;
+  font-size: 0.95rem;
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+.card-form input,
+.card-login input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  background-color: #f8fafc;
+  box-sizing: border-box;
+}
+
+.card-form .form-check-input {
+  width: 1em;
+  height: 1em;
+  padding: 0;
+}
+
+.botones-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.card-form .btn-enviar,
+.card-login .btn-enviar,
+.botones-form button {
+  width: 100%;
+  padding: 14px;
+  background-color: #ff6b6b;
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.card-form .btn-enviar:hover,
+.card-login .btn-enviar:hover,
+.botones-form button:hover {
+  background-color: #e55a5a;
+  color: #ffffff;
+}
+
+.card-form .btn-volver,
+.card-login .btn-volver {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  width: 100%;
+  padding: 12px;
+  background-color: transparent;
+  color: #094b39;
+  border: 2px solid #094b39;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card-form .btn-volver:hover,
+.card-login .btn-volver:hover {
+  background-color: #094b39;
+  color: #ffffff;
+}

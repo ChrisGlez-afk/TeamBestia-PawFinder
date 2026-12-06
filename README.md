@@ -47,34 +47,76 @@ Para visualizar el prototipo Front-End de manera local:
    +--------> [Catálogo de Adopción] ---> [Detalle de Mascota]
 </pre>
 
-<h2 id="matriz"> Matriz de Trazabilidad</h2>
+## Matriz de Trazabilidad
 
-<p>Relación directa entre los requerimientos funcionales documentados y su implementación en el prototipo:</p>
+La matriz vincula cada requisito con las páginas, scripts o documentos que lo evidencian. El estado describe el alcance actual del prototipo, no una garantía de operación en producción.
 
-<ul>
-  <li>
-    <strong> RF-01 / RF-02: Gestión de Acceso</strong>
-    <ul>
-      <li><code>registro.html</code> | Formulario para Adoptantes/Refugios con validaciones en <em>js/validaciones.js</em>.</li>
-      <li><code>login.html</code> | Autenticación de usuarios con redirección condicional al área privada.</li>
-    </ul>
-  </li>
-  <br>
-  <li>
-    <strong> RF-05 / RF-06: Exploración y Catálogo</strong>
-    <ul>
-      <li><code>inicio.html</code> | Vista principal usando <em>CSS Grid</em> para renderizar las tarjetas (Cards) de las mascotas.</li>
-      <li><code>inicio.html</code> | Implementación de barra lateral estática para el filtrado visual.</li>
-    </ul>
-  </li>
-  <br>
-  <li>
-    <strong> RF-03 / RF-04: Administración (Refugios)</strong>
-    <ul>
-      <li><code>dashboard.html</code> | Panel de control protegido. Incluye tabla responsiva y modales integrados para la edición y alta de nuevas mascotas.</li>
-    </ul>
-  </li>
-</ul>
+```mermaid
+flowchart LR
+  subgraph RF["Requisitos funcionales"]
+    RF01["RF-01 · Mostrar mascotas disponibles"]
+    RF02["RF-02 · Buscar y filtrar por texto, especie y raza"]
+    RF03["RF-03 · Crear cuenta de adoptante y validar datos"]
+    RF04["RF-04 · Registrar refugios y veterinarias como aliados"]
+    RF05["RF-05 · Iniciar/cerrar sesión y distinguir roles"]
+    RF06["RF-06 · Importar mascotas al catálogo"]
+    RF07["RF-07 · Revisar y administrar publicaciones"]
+    RF08["RF-08 · Solicitar adopción con sesión de adoptante"]
+    RF09["RF-09 · Presentar el proyecto y orientar la navegación"]
+  end
+
+  subgraph RNF["Requisitos no funcionales"]
+    RNF01["RNF-01 · Adaptar la interfaz a distintos tamaños de pantalla"]
+    RNF02["RNF-02 · Informar el carácter académico y las limitaciones del prototipo"]
+  end
+
+  subgraph EVID["Implementación / evidencia"]
+    E01["adoptar.html · JS/adoptar.js · APIs Dog CEO y TheCatAPI"]
+    E02["adoptar.html · JS/adoptar.js"]
+    E03["registro.html · JS/registro.js"]
+    E04["registroAliados.html · JS/registro.js"]
+    E05["login.html · JS/login.js · JS/sesion.js · JS/admin.js"]
+    E06["admin.html · JS/admin.js · localStorage"]
+    E07["admin.html · JS/admin.js"]
+    E08["JS/adoptar.js · sessionStorage"]
+    E09["index.html"]
+    E10["CSS/estilo.css · CSS/formularios.css · Bootstrap"]
+    E11["PRIVACY · SECURITY.md · TERMS.md"]
+  end
+
+  subgraph EST["Estado"]
+    S01(["Implementado en el prototipo"])
+    S02(["Implementado en el prototipo"])
+    S03(["Implementado en el prototipo"])
+    S04(["Implementado en el prototipo"])
+    S05(["Implementado en el prototipo"])
+    S06(["Implementado en el prototipo"])
+    S07(["Implementado en el prototipo"])
+    S08(["Parcial · solo muestra confirmación; no persiste ni envía solicitudes"])
+    S09(["Implementado en el prototipo"])
+    S10(["Implementado"])
+    S11(["Documentado · no sustituye controles técnicos"])
+  end
+
+  RF01 --> E01 --> S01
+  RF02 --> E02 --> S02
+  RF03 --> E03 --> S03
+  RF04 --> E04 --> S04
+  RF05 --> E05 --> S05
+  RF06 --> E06 --> S06
+  RF07 --> E07 --> S07
+  RF08 --> E08 --> S08
+  RF09 --> E09 --> S09
+  RNF01 --> E10 --> S10
+  RNF02 --> E11 --> S11
+
+  classDef implemented fill:#e6f4ea,stroke:#27864a,color:#163d24
+  classDef partial fill:#fff3cd,stroke:#c58b00,color:#604400
+  classDef documented fill:#e8eef7,stroke:#5274a5,color:#20334f
+  class S01,S02,S03,S04,S05,S06,S07,S09,S10 implemented
+  class S08 partial
+  class S11 documented
+```
 
 <hr>
 

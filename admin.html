@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Admin | PawFinder</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar navbar-expand-lg">
+      <a class="navbar-brand logo d-flex align-items-center gap-2" href="index.html">
+        <img src="img/pawfinderlogo.png" alt="Logo PawFinder">
+        <span>Paw<span class="patita">Finder</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="menuNav">
+        <div class="menu">
+          <a href="index.html">Inicio</a>
+          <a href="adoptar.html">Adoptar</a>
+          <a href="registroAliados.html">Aliados</a>
+          <a id="linkAdmin" class="activo" href="admin.html">Admin</a>
+          <a id="btnSesion" class="btn-login" href="login.html">Ingresar</a>
+          <span id="nombreUsuarioSesion" class="usuario-sesion"></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="catalogo">
+    <div class="container">
+      <div class="cabecera-catalogo">
+        <div>
+          <h1>Administración de mascotas</h1>
+          <p id="estadoAdmin" class="mb-0">Importa perros y gatos desde las APIs y elige cuáles publicar.</p>
+        </div>
+        <div class="d-flex flex-wrap gap-2">
+          <button id="btnImportar" type="button" class="btn-verde border-0">Importar perros y gatos</button>
+          <button id="btnLimpiarTodo" type="button" class="btn-borde bg-white">Vaciar catálogo</button>
+        </div>
+      </div>
+
+      <div id="listaAdmin" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span class="logo">Paw<span class="patita">Finder</span></span>
+    <span class="text-muted small">© 2026 PawFinder Adopciones en León</span>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/sesion.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
