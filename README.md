@@ -33,9 +33,6 @@ Para visualizar el prototipo Front-End de manera local:
 2.  Navegar al directorio del proyecto: `cd TeamBestia-PawFinder`
 3.  Abrir el archivo `index.html` en un navegador web o ejecutar mediante un servidor local (ej. Live Server).
 
-**Credenciales de Demostración:**
-*   Usuario: demo@pawfinder.com
-*   Contraseña: password123
 
 ## Mapa de Navegación
 
