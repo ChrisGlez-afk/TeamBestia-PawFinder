@@ -185,27 +185,51 @@ body {
 }
 
 .btn-verde {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   background-color: #044B3A;
-  color: white;
-  padding: 15px 30px;
+  color: #FFFFFF;
+  border: 2px solid #044B3A;
+  padding: 13px 28px;
   border-radius: 50px;
   text-decoration: none;
+  font-family: 'Nunito', sans-serif;
+  font-size: 1rem;
   font-weight: 700;
-  transition: transform 0.2s;
+  cursor: pointer;
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
 }
 
 .btn-verde:hover {
-  transform: translateY(-3px);
-  color: white;
+  background-color: #03362A;
+  border-color: #03362A;
+  color: #FFFFFF;
 }
 
 .btn-borde {
-  color: #1A202C;
-  text-decoration: none;
-  font-weight: 700;
-  border: 1px solid #CBD5E0;
-  padding: 14px 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #FFFFFF;
+  color: #044B3A;
+  border: 2px solid #044B3A;
+  padding: 13px 28px;
   border-radius: 50px;
+  text-decoration: none;
+  font-family: 'Nunito', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.btn-borde:hover {
+  background-color: #044B3A;
+  border-color: #044B3A;
+  color: #FFFFFF;
 }
 
 .hero-img {
